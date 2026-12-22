@@ -1,10 +1,8 @@
 # Ayu Dark v2 for Omarchy
 
-This dark theme pairs the Ayu Dark palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
+This dark theme pairs the Ayu Dark palette with six 6K Stillframe wallpapers in blue black, amber and deep orange. Each wallpaper looks like a photo and shows one thing that cannot be true.
 
-[![Emberfall, Dive Bell, Blacktop, Kiln](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Caldera, Ignition, Prowl, Flare Stack, Matinee, Lode](screenshots/gallery.webp)
 
 ## Install
 
@@ -16,18 +14,18 @@ To apply this theme again, run `omarchy theme set ayu-dark-v2`.
 
 To select the next wallpaper, run `omarchy theme bg next`.
 
-To enable the intros, run `omarchy theme bg intro enable`. Hyprland animations must also be on.
-
 ## Wallpapers
 
-| Wallpaper | Scene | Intro |
-| --- | --- | --- |
-| [Emberfall](backgrounds/1-emberfall.webp) | A river of orange lava tumbles down black basalt cliffs into a midnight sea. | [Play](backgrounds/intros/1-emberfall.mp4) |
-| [Dive Bell](backgrounds/2-divebell.webp) | A small yellow research submersible shines its searchlight on a deep submarine canyon. | [Play](backgrounds/intros/2-divebell.mp4) |
-| [Blacktop](backgrounds/3-blacktop.webp) | A lone motorcycle with a golden headlight approaches on a wet desert highway under the Milky Way. | [Play](backgrounds/intros/3-blacktop.mp4) |
-| [Kiln](backgrounds/4-kiln.webp) | An incandescent glass vessel hangs from a blowpipe inside a shadowy glassworks. | [Play](backgrounds/intros/4-kiln.mp4) |
+| Wallpaper | Scene |
+| --- | --- |
+| [Caldera](backgrounds/1-caldera.webp) | A calm black volcano erupts only in its reflection. |
+| [Ignition](backgrounds/2-ignition.webp) | The smoke of a rocket is a thunderstorm. |
+| [Prowl](backgrounds/3-prowl.webp) | The stripes of a tiger glow like embers. |
+| [Flare Stack](backgrounds/4-flarestack.webp) | An oil platform stands in a sea of clouds. |
+| [Matinee](backgrounds/5-matinee.webp) | The light of a film projector falls as gold sand. |
+| [Lode](backgrounds/6-lode.webp) | Veins of gold light an abandoned mine. |
 
-Each WebP image measures 6144 × 3456 pixels. Each H.264 intro runs for 5.25 seconds at 3840 × 2160 and 24 frames per second.
+Each WebP image measures 6144 × 3456 pixels.
 
 ## Workspace 6
 
